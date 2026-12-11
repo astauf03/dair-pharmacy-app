@@ -616,7 +616,7 @@ export default function N5() {
 
     const storyMap = new mapboxgl.Map({
       container: mapContainer.current,
-      style: 'mapbox://styles/mapbox/light-v11',
+      style: 'mapbox://styles/mapbox/outdoors-v12',
       center: PROVINCES.gauteng.center,
       zoom: PROVINCES.gauteng.zoom,
       interactive: false,

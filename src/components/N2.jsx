@@ -25,7 +25,7 @@ const BASE = import.meta.env.BASE_URL || '/'
 // buildChartDataFromGeoJSON has been removed; JSONs are imported directly.
 
 const EA_TYPE_LEGEND = SETTLEMENT_TYPES
-  .filter(type => type !== 'No Dwellings (2011)')
+  /*.filter(type => type !== 'No Dwellings (2011)') */
   .map(type => ({ color: SETTLEMENT_TYPE_COLORS[type], label: type }))
 
 const POPULATION_GROUP_KEYS = POPULATION_GROUPS.map(group => group.key)
@@ -44,7 +44,7 @@ const STEPS = [
     fly: { center: [28.5, -27.5], zoom: 5.8 },
   },
   {
-    eyebrow: 'Spatial Context: Neighborhoods',
+    eyebrow: 'Gauteng Neighborhoods',
     heading: 'What are the most common neighborhoods in Gauteng?',
     body: 'The urban layout of Gauteng is a direct product of apartheid spatial planning, resulting in a patchwork of neighborhood types in close proximity. Gated estates and walled suburbs concentrated in the wealthy core sit alongside former "whites-only" suburbs, while townships, and informal settlements. Historically non-white neighborhoods are pushed to the urban periphery.',
     fly: { center: [27.9943239, -26.0410534], zoom: 7.7 },
@@ -55,7 +55,7 @@ const STEPS = [
     legendTitle: 'Settlement Type',
   },
   {
-    eyebrow: 'Spatial Context: Neighborhoods and Population',
+    eyebrow: 'Gauteng: Population and Density',
     heading: 'Population Density',
     body: 'Population in Gauteng is notably diverse in Population Group composition, with Black Africans comprising the large majority, followed by smaller but significant shares of White, Coloured, and Indian/Asian residents. This Population Group geography maps unevenly onto neighborhood type: the province spans affluent gated suburbs and middle-class neighborhoods through to established townships, informal settlements, and backyard dwellings. The latter of these categories house a disproportionate share of Black African residents as a direct legacy of apartheid-era spatial planning.',
     fly: { center: [27.9943239, -26.0410534], zoom: 7.9 },
@@ -66,7 +66,7 @@ const STEPS = [
     legendTitle: 'Population Density',
   },
   {
-    eyebrow: 'Spatial Context: Neighborhoods',
+    eyebrow: 'KwaZulu-Natal Neighborhoods',
     heading: 'What are the most common neighborhoods in KwaZulu-Natal?',
     body: "The provincial layout of KwaZulu-Natal reflects a different but equally complex spatial legacy shaped by apartheid-era planning and the province's distinct geography. The population stretches from a densely populated coastal corridor anchored by Durban to vast rural interior regions of rugged, hilly terrain. Rather than a single concentrated urban core, KZN is characterized by a more dispersed settlement pattern where formal urban centers, peri-urban townships, and deeply rural traditional settlements coexist across a larger and more varied landscape.",
     fly: { center: [31.0, -29.0], zoom: 6.7 },
@@ -77,7 +77,7 @@ const STEPS = [
     legendTitle: 'Settlement Type',
   },
   {
-    eyebrow: 'Spatial Context: Neighborhoods and Population',
+    eyebrow: 'KwaZulu-Natal: Population and Density',
     heading: 'Population density in KZN',
     body: "KZN's population is more ethnically homogenous than Gauteng's, with Black Africans comprising an overwhelming majority of residents, alongside smaller communities of Indian/Asian descent (a demographic legacy of indentured labor in the colonial era), as well as White and Coloured residents. KZN's inequalities are as much rural-urban as they are neighborhood-to-neighborhood, with large populations in former KwaZulu homeland areas lacking access to services concentrated along the coast and in Durban's metropolitan core.",
     fly: { center: [31.0, -29.0], zoom: 7 },
@@ -279,7 +279,7 @@ export default function N2() {
 
     map.current = new mapboxgl.Map({
       container: mapContainer.current,
-      style: 'mapbox://styles/mapbox/light-v11',
+      style: 'mapbox://styles/mapbox/outdoors-v12',
       center: [28.0, -26.2],
       zoom: 6,
       interactive: false,

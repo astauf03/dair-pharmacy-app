@@ -1,5 +1,5 @@
 .n3 {
-    background: var(--surface-paper);
+    background: var(--surface-warm);
     display: flex;
     flex-direction: column; 
     justify-content: center;                 

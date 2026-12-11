@@ -67,7 +67,7 @@ export const SETTLEMENT_TYPES = [
   'Traditional (Former Homeland)',
   'Collective Living Quarters',
   'Non-Residential',
-  'No Dwellings (2011)',
+  'No Dwellings (2011)'
 ]
 
 // Raw EA_TYPE to Settlement Type. Any value ending in "_*" is a clipped
@@ -106,14 +106,14 @@ export const settlementTypeOf = (eaType) => {
 // Farms color. Non-Residential uses the Industrial color. No Dwellings (2011)
 // uses a neutral light gray.
 export const SETTLEMENT_TYPE_COLORS = {
-  'Suburb': '#6B8FA8',
+  'Suburb': '#7491a4',
   'Farms & Smallholdings': '#C8B878',
   'Township': '#702424',
   'Informal Settlement': '#C4713A',
-  'Traditional (Former Homeland)': '#4A7C6F',
+  'Traditional (Former Homeland)': '#aabbaa',
   'Collective Living Quarters': '#EBC159',
   'Non-Residential': '#555566',
-  'No Dwellings (2011)': '#E8E4DC',
+  'No Dwellings (2011)': '#000000'
 }
 
 // Wealth Class

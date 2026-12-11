@@ -13,8 +13,8 @@
   background: var(--surface-warm);
   border-radius: var(--radius-lg);
   padding: var(--space-lg);
-  width: min(400px, 90%);
-  border-left: 3px solid transparent;
+  width: min(500px, 100%);
+  /*border-left: 3px solid transparent;*/
   opacity: 0.4;
   transform: translateY(12px);
   transition: opacity 200ms ease, transform 200ms ease, border-color 200ms ease;

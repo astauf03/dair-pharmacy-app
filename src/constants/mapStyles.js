@@ -17,11 +17,11 @@ export const SETTLEMENT_TYPE_FILL_EXPRESSION = [
 // ── Population Group keys and colors ──────────────────────────────────────────
 
 export const RACE_COLORS = {
-  'Black African': '#8DD3C7',
-  'Coloured':      '#FFFFB3',
-  'Indian/Asian':  '#BEBADA',
-  'White':         '#C97B4B',
-  'Other':         '#80B1D3',
+  'Black African': '#2E3E6C',
+  'Coloured':      '#E6D920',
+  'Indian/Asian':  '#007A4D',
+  'White':         '#7D64AD',
+  'Other':         '#C8B89A',
 }
 
 // ── Density expressions ───────────────────────────────────────────────────────

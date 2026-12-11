@@ -156,7 +156,7 @@ function ContextBand() {
           <div className="context-band__question-item">
             <span className="context-band__question-num">02</span>
             <p className="context-band__question-text">
-              What populations face access barriers?
+              What populations have adequate access to pharmacy services, and what populations face access barriers?
             </p>
           </div>
           <div className="context-band__question-item">
