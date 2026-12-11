@@ -164,7 +164,7 @@ const STEPS = [
     topic: 'extent',
     eyebrow: 'KwaMashu, KwaZulu-Natal',
     heading: 'KwaMashu study area',
-    body: 'Moving on to KwaMashu, this is a township in KwaZulu-Natal. KwaMashu is located west of Durban and has more SALs than Olievenhoutbosch. Let us examine the pharmacy access conditions.',
+    body: 'Moving on to KwaMashu, this is a township in KwaZulu-Natal. KwaMashu is located west of Durban and has more enumeration areas than Olievenhoutbosch. Let us examine the pharmacy access conditions.',
     layers: ['extent-fill', 'extent-line'],
     zoom: 12,
   },

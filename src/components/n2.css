@@ -13,7 +13,7 @@
   display: block;
   font-size: var(--text-micro);
   font-weight: 500;
-  color: var(--color-blue);           /* SA flag blue eyebrow */
+  color: var(--color-blue);           
   letter-spacing: 0.09em;
   text-transform: uppercase;
   margin-bottom: var(--space-sm);
@@ -23,7 +23,7 @@
   font-size: var(--text-chapter);
   font-weight: 600;
   color: var(--text-primary);
-  max-width: 720px;                  /* same constraint as N1 */
+  max-width: 720px;                  
   margin-bottom: var(--space-lg);
 }
 
@@ -31,7 +31,7 @@
   font-size: var(--text-body);
   color: var(--text-secondary);
   line-height: 1.75;
-  max-width: 720px;                  /* constraint lives on the text, not the wrapper */
+  max-width: 720px;                  
   margin-bottom: var(--space-lg);
 }
 

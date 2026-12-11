@@ -534,14 +534,14 @@ function addMapLayers(map) {
     type: 'line',
     source: 'n5-gauteng-boundary-source',
     layout: { visibility: 'none' },
-    paint: { 'line-color': '#555566', 'line-width': 1.5, 'line-opacity': 0.8 },
+    paint: { 'line-color': '#d14b18', 'line-width': 3, 'line-opacity': 0.8 },
   })
   map.addLayer({
     id: 'n5-kzn-boundary',
     type: 'line',
     source: 'n5-kzn-boundary-source',
     layout: { visibility: 'none' },
-    paint: { 'line-color': '#555566', 'line-width': 1.5, 'line-opacity': 0.8 },
+    paint: { 'line-color': '#007A4D', 'line-width': 3, 'line-opacity': 0.8 },
   })
   map.addLayer({
     id: 'n5-ea-type',

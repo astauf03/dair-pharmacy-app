@@ -37,7 +37,7 @@ export const DENSITY_COLOR_STOPS = [
 
 export const PHARMACY_DOT_PAINT = {
   'circle-radius': ['interpolate', ['linear'], ['zoom'], 6, 1.5, 12, 5],
-  'circle-color': '#007A4D',
+  'circle-color': '#004c30',
   'circle-stroke-color': '#ffffff',
   'circle-stroke-width': 0.75,
   'circle-opacity': 0.9,

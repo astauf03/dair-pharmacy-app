@@ -308,7 +308,7 @@ export default function N2() {
         id: 'gauteng', type: 'line',
         source: 'gauteng_boundary',
         layout: { visibility: 'none' },
-        paint: { 'line-color': '#2E3E6C', 'line-width': 2 },
+        paint: { 'line-color': '#d14b18', 'line-width': 3 },
       })
 
       // KZN boundary
@@ -320,7 +320,7 @@ export default function N2() {
         id: 'kzn', type: 'line',
         source: 'kzn_boundary',
         layout: { visibility: 'none' },
-        paint: { 'line-color': '#ebc159', 'line-width': 2 },
+        paint: { 'line-color': '#007A4D', 'line-width': 3 },
       })
 
       // Point sources — gauteng.geojson and kzn.geojson are centroid point files

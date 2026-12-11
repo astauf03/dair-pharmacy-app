@@ -1,6 +1,6 @@
 .n5 {
   display: flex;
-  background: var(--surface-carton);
+  background: var(--surface-warm);
 }
 
 .n5__scroll {
